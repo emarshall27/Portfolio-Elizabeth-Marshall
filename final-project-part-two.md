@@ -1,68 +1,29 @@
 | [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [makeover monday](makeover-monday.md) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
-# Wireframes / storyboards
-> Using your sketches developed last week, further develop your story outline and relevant components visually through the use of wireframing / storyboards. Using your outline as a guide, include high-fidelity, individual draft data visualizations of the critical elements of your story you want to share with your reader. Note: you can build these elements out directly in Shorthand this week if you wish.  Reminder: this template is intended to help, but it doesn't substitute for reading through the full homework assignment!  The assignment page on Canvas includes many important details for completing Part II of the final project. 
+# Link to Shorthand
+[Working Draft - Loving National Parks to Death?](https://carnegiemellon.shorthandstories.com/loving-national-parks-to-death-tswd-final/index.html)
 
-Text here!
+# User Research & Interviews
 
-# User research 
+Target Audience: My target audience is general park visitors, outdoor enthusiasts, and people interested in conservation who may not realize how visitation impacts national parks.
 
-## Target audience
-> Include your approach to identifying representative individuals, and who you hope to reach with your story. 
+Recruitment Approach: I plan to gather feedback from three people with varying levels of outdoor experience, including someone who regularly hikes, someone who has visited national parks, and someone with less experience visiting parks.
 
-Text here!
+Interview Script:
+What stands out to you about this topic?
+Did any of the data surprise you?
+Are the charts easy to understand?
+Is the story clear and engaging?
+What would you change or want to know more about?
 
-## Interview script
-> List the goals from your research, and the questions you intend to ask. 
+Findings: Feedback generally suggested that the topic was interesting and relevant, especially the comparison between Zion, Yosemite, and Acadia. One person felt visitation numbers alone did not clearly communicate environmental impact, while another thought comparing visitation to park size was the most interesting visualization. There was also feedback that the story should avoid making visitors feel blamed and instead focus on sustainable solutions.
 
-Text here!
+Changes for Part III: I plan to make chart titles more descriptive, simplify labels, make comparisons between the three parks easier to follow, and better connect each visualization to the overall story. I also want to make the proposed solutions more prominent so the project focuses not only on the problem of overcrowding but also on what can be done to protect parks while keeping them accessible.
 
-| Goal | Questions to Ask |
-|------|------------------|
-|      |                  |
-|      |                  |
-|      |                  |
-
-
-Text here!
-
-## Interview findings
-> Detail the findings from your interviews.  Do not include PII.  Capture specific insights where possible.
-
-Text here!
-
-| Questions               | Interview 1 (briefly describe) | Interview 2 | Interview 3 |
-|-------------------------|--------------------------------|-------------|-------------|
-| Question you asked here | Insightful feedback            |             |             |
-|                         |                                |             |             |
-|                         |                                |             |             |
-
-
-# Identified changes for Part III
-> Document the changes you plan on implementing next week to address any issues identified.  
-
-Text here!
-
-| Research synthesis                       | Anticipated changes for Part III                                                |
-|------------------------------------------|---------------------------------------------------------------------------------|
-| Findings or observations from interviews | Describe what, if any changes you anticipate making to address the observation. |
-|                                          |                                                                                 |
-|                                          |                                                                                 |
-|                                          |                                                                                 |
-| ...add more rows as necessary            |                                                                                 |
-
-> ...include any final thoughts you have here. 
-
-Text here!
-
-# Moodboards / personas
-> If you did this optional part, include details here.  Otherwise remove this section
-
-Text here!
 
 ## References
-_List any references you used here._
+I am currently compiling sources & will update this soon.
 
 ## AI acknowledgements
-_If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here._
+I used Notebook LM to organize my sources and Google Gemini to help me better sort out my charts.
 
