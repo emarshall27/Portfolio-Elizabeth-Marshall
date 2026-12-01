@@ -1,4 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [makeover monday](makeover-monday.md) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
+| [home page](https://emarshall27.github.io/Portfolio-Elizabeth-Marshall/) | [data viz examples](dataviz-examples) | [makeover monday](makeover-monday.md) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # Link to Shorthand
 [Working Draft - Loving National Parks to Death?](https://carnegiemellon.shorthandstories.com/loving-national-parks-to-death-tswd-final/index.html)
