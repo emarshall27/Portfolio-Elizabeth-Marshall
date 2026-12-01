@@ -14,11 +14,11 @@ Outside of school and work, I love running, hiking, camping, traveling, reading,
 - How to set up a portfolio on github!
 
 # Portfolio
-## TSWD Githib Assignment 1
+TSWD Githib Assignment 1
 
-## TSWD Github Assignment 2
+TSWD Github Assignment 2
 
-## TSWD Final Project
+TSWD Final Project
 
 ## References
 None
