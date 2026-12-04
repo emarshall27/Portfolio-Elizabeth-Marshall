@@ -7,6 +7,7 @@
 
 [final project III](final-project-part-three)
 
+Link to Final Story:
 [Loving National Parks to Death? The Effects of Rising Popularity on Conservation Efforts](https://carnegiemellon.shorthandstories.com/loving-national-parks-to-death-tswd-final/index.html)
 
 # Project Overview
